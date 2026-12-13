@@ -17,3 +17,5 @@ The star rating up front does the framing work: it signals the review format
 instantly, sets a low-but-not-zero score that matches the mixed feelings in
 the text, and leaves room for the final line to explain what would earn the
 missing stars.
+
+Validation: main.ts run twice from a foreign cwd, entry.txt byte-identical, 166 characters.
